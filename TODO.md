@@ -23,6 +23,16 @@ Work queue per [`development/16-work-tracking.md`](development/16-work-tracking.
   did a specific rule fail often enough to be automated or dropped?
   Refs: agents/04-agent-communication-protocol.md
 
+- **[P2][DOCS][agents] Review the workspace hygiene chapter - OPEN**
+  Adopted 2026-10-19 as `status: accepted` (v2.5.0). Review at ~2026-11-19
+  and again at ~2027-01-19. Done when: both reviews happened and the
+  chapter was left unchanged, reworded, or re-tiered, with the outcome in
+  `CHANGELOG.md`. Questions for the first review: did the `/tmp` scratch
+  root survive contact with real diagnostics, did the `MANIFEST.md`
+  actually get written, and did any rule fail often enough to warrant the
+  deferred check.
+  Refs: agents/05-agent-workspace-hygiene.md
+
 - **[P3][DOCS][agents] Reference the protocol from AGENTS.md.template - OPEN**
   The template does not yet link
   `agents/04-agent-communication-protocol.md`, so new repositories

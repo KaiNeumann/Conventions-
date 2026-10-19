@@ -21,6 +21,7 @@ inventoried, and promoted.
 | [`02-mcp-servers.md`](02-mcp-servers.md) | Accepted / candidate / rejected MCP servers |
 | [`03-agent-skills.md`](03-agent-skills.md) | Skill format, inventory (own + adopted), promotion path |
 | [`04-agent-communication-protocol.md`](04-agent-communication-protocol.md) | Shared task-control and communication protocol for agents: goal retention, clarification, scope, density, completion |
+| [`05-agent-workspace-hygiene.md`](05-agent-workspace-hygiene.md) | Where agent artifacts may live and when they must disappear: production/workspace/diagnostic zones, session scratch root, manifest, ban on artifacts beside production data, mount points and placeholder directories, user home directories, cleanup contract, cleanup safety, diagnostics vs backups |
 
 Improvements to the generic parts flow back into this repository first
 (rule of origin).

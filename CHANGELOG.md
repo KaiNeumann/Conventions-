@@ -13,6 +13,32 @@ versioning follows [Semantic Versioning](https://semver.org/):
   non-binding additions
 - **PATCH** - clarifications, wording, formatting
 
+## [2.5.0] - 2026-10-19
+
+### Added
+
+- `agents/05-agent-workspace-hygiene.md`: new accepted chapter defining
+  where agent-created files may live and when they must disappear. The
+  production / workspace / diagnostic zone split; one session scratch
+  root under `/tmp` (diagnostics must not survive a reboot); a
+  `MANIFEST.md` written before the first artifact; a ban on agent-created
+  backups, dumps, logs, probe files, and editor litter inside production
+  paths, scoped by authorship rather than filename; mount points and
+  placeholder directories (Ansible-owned mount points are infrastructure
+  and must not be deleted, undefined ones are a finding rather than a
+  cleanup target, ownership rather than emptiness is the test); user home
+  directories as production-class, covering credentials, dotfile edits,
+  and isolated tool caches; the cleanup contract (end-of-session default,
+  7-day ceiling, manifest read before any stale removal, promote before
+  delete); cleanup safety (absolute paths, no partially expanded delete
+  targets, inventory before mass cleanup); diagnostics versus backups;
+  secrets in diagnostics; scoped audit commands; and the decision to keep
+  enforcement prompt-level until repeated violations justify a check.
+
+### Changed
+
+- `agents/README.md`: index entry for the new chapter.
+
 ## [2.4.0] - 2026-10-05
 
 ### Added
